@@ -1,0 +1,11 @@
+Kartal, H.; Oztekin, A.; Gunasekaran, A.; Cebi, F. (2016). An integrated decision analytic framework of machine learning with multi-criteria decision making for multi-attribute inventory classification. Computers & Industrial Engineering, 101, 599-613. https://doi.org/10.1016/j.cie.2016.06.004
+
+Access: full text not freely downloadable (paywalled)
+Source: https://www.sciencedirect.com/science/article/abs/pii/S0360835216301991
+Source (landing/repository): https://research.itu.edu.tr/en/publications/an-integrated-decision-analytic-framework-of-machine-learning-wit/
+Source (DOI): https://doi.org/10.1016/j.cie.2016.06.004
+
+Abstract:
+This study develops a hybrid methodology that integrates machine learning algorithms with multi-criteria decision making (MCDM) techniques to effectively conduct multi-attribute inventory analysis. In the proposed framework, ABC analyses are first performed using three different MCDM methods - simple-additive weighting (SAW), the analytical hierarchy process (AHP), and VIKOR - to determine the appropriate class (A, B, or C) for each inventory item based on multiple criteria. Subsequently, four machine learning algorithms - naive Bayes, Bayesian network, artificial neural network (ANN), and support vector machine (SVM) - are implemented to predict the classes of the initially determined stock items. A comprehensive case study conducted at a large-scale automotive company is used to validate the proposed model. The results show that support vector machines achieve the best classification accuracy, that the machine learning algorithms successfully cope with the imbalanced-data problem inherent in inventory class distributions, and that the proposed method yields significantly better results than other approaches reported in the literature while remaining flexibly applicable to other multi-criteria inventory classification problems.
+
+Note: Abstract reconstructed/summarized from publicly available descriptions on the ScienceDirect, Istanbul Technical University (ITU) institutional repository, and Dimensions landing pages, as the publisher full text is paywalled.

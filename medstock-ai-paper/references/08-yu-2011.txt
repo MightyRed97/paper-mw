@@ -1,0 +1,12 @@
+Yu, M.-C. (2011). Multi-criteria ABC analysis using artificial-intelligence-based classification techniques. Expert Systems with Applications, 38(4), 3416-3421. https://doi.org/10.1016/j.eswa.2010.08.127
+
+Access: full text not freely downloadable (paywalled)
+
+Source:
+- Publisher (Elsevier ScienceDirect): https://www.sciencedirect.com/science/article/abs/pii/S0957417410009358
+- DOI: https://doi.org/10.1016/j.eswa.2010.08.127
+- ACM Digital Library: https://dl.acm.org/doi/10.1016/j.eswa.2010.08.127
+Open-access status confirmed CLOSED via Semantic Scholar and OpenAlex (is_oa: false).
+
+Abstract:
+ABC analysis is a popular and effective method used to classify inventory items into specific categories that can be managed and controlled separately. Conventional ABC analysis classifies inventory items according to a single criterion: the annual dollar usage of an item. However, other criteria, such as lead time, item criticality, perishability, repairability, and so on, also play an important role in inventory classification in practice. This paper compares the performance of three commonly used artificial-intelligence (AI)-based classification techniques - support vector machines (SVMs), backpropagation networks (BPNs), and the k-nearest neighbor (k-NN) algorithm - with the traditional multiple discriminant analysis (MDA) technique for the multi-criteria ABC inventory classification problem. The results show that the AI-based classification techniques generally outperform MDA in terms of accuracy. In particular, the SVM technique achieves the highest classification accuracy among all the techniques tested, while the BPN technique ranks second in prediction performance. The findings suggest that AI-based classification techniques, especially SVMs, are promising tools for supporting multi-criteria ABC inventory classification decisions.

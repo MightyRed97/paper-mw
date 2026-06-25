@@ -1,0 +1,15 @@
+Hunt, G. D. H.; Goldszmidt, G. S.; King, R. P.; Mukherjee, R. (1998). Network Dispatcher: A Connection Router for Scalable Internet Services. Computer Networks and ISDN Systems (WWW7), 30(1-7), 347-357.
+DOI: https://doi.org/10.1016/S0169-7552(98)00088-9
+
+Access: full text not freely downloadable (paywalled)
+The journal version is behind a paywall (Elsevier/ScienceDirect and ACM Digital Library). The IBM Research page is a landing page only. The complete full text exists only as HTML in the WWW7 conference archives (no free PDF), so this text fallback is provided.
+
+Source(s):
+- WWW7 archive (full HTML text): https://www.ra.ethz.ch/cdstore/www7/1899/com1899.htm
+- WWW7 archive (full HTML text): https://archives.iw3c2.org/www7/programme/fullpapers/1899/com1899.html
+- Publisher (paywalled): https://www.sciencedirect.com/science/article/abs/pii/S0169755298000889
+- ACM (paywalled): https://dl.acm.org/doi/10.1016/S0169-7552(98)00088-9
+- IBM Research (landing): https://research.ibm.com/publications/network-dispatcher-a-connection-router-for-scalable-internet-services
+
+Abstract:
+Network Dispatcher (ND) is a TCP connection router that supports load sharing across several TCP servers. Prototypes of Network Dispatcher were used to support several large scale high-load Web sites. Network Dispatcher provides a fast IP packet-forwarding kernel-extension to the TCP/IP stack. Load sharing is supported by a user-level manager process that monitors the load on the servers and controls the connection allocation algorithm in the kernel extension. This paper describes the design of Network Dispatcher, outlines Network Dispatcher's performance in the context of http traffic, and presents several of its features including high-availability, support for WANs, and client affinity.
